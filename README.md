@@ -204,14 +204,6 @@ By working through these chapters, you'll learn:
 - Examples use real-world scenarios (AI models, data analysis, currency conversion)
 - Error handling is demonstrated in later chapters
 
-## 🤝 Contributing
-
-This is a personal learning project, but feel free to fork and adapt for your own learning journey!
-
-## 📄 License
-
-This project is open source and available for educational purposes.
-
 ---
 
 **Happy Learning! 🎓**
